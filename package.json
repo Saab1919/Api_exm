@@ -1,0 +1,27 @@
+{
+  "name": "examen_api_clean_architecture",
+  "version": "1.0.0",
+  "description": "API Clean Architecture para examen",
+  "keywords": [
+    "api",
+    "clean",
+    "architecture",
+    "examen"
+  ],
+  "author": "Santiago Aguirre",
+  "license": "ISC",
+  "type": "module",
+  "main": "src/infraestructura/interfaces/server.js",
+  "scripts": {
+    "start": "node src/infraestructura/interfaces/server.js",
+    "dev": "node --watch src/infraestructura/interfaces/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.1",
+    "bcryptjs": "^2.4.3"
+  }
+}
